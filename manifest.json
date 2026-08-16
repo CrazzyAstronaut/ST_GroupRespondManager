@@ -1,0 +1,11 @@
+{
+    "display_name": "ST Group Respond Manager",
+    "loading_order": 30,
+    "requires": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "bicho",
+    "version": "2.0.0",
+    "homePage": "https://github.com/CrazzyAstronaut/ST_GroupRespondManager",
+    "auto_update": true
+}
